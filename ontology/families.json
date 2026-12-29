@@ -30,7 +30,7 @@
     ],
     "id_namespace": "FAM:",
     "id_status": "CONFIRMED",
-    "id_confirmed_by": "Kavik (JinnZ2)",
+    "id_confirmed_by": "JinnZ2",
     "id_confirmed_at": "2026-05-04",
     "validation_rule": "external bindings (e.g. equation.families[]) must resolve to an id in this file or be rejected at index-build time",
     "license": "CC0-1.0",
