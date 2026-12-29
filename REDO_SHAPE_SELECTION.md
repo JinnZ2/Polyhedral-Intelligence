@@ -3,7 +3,7 @@ status: PROPOSED (design marker for the Polyhedral-Intelligence redo; nothing he
 
 # Redo: the polyhedron as a selected view
 
-## Intent [stated by Kavik, 2026-12-09, voice]
+## Intent [stated by the owner, 2026-12-09, voice]
 ```text
 - the polyhedron is a way of viewing, not one shape
 - each valid shape apportions the Families and Principles differently -> different equations for validation
@@ -26,7 +26,7 @@ problem/options
   -> VALIDITY       the shape passes the coordinate checks (WO-SHAPE) — taught or mutated alike
   -> APPORTION      shape faces/vertices -> which Families and Principles are adjacent
   -> COMPOUND       adjacent equations combined; which pairs triangulate
-  -> RESULT CHECK   AI reader: against math / calculation / language-pattern tests; Kavik: against terrain
+  -> RESULT CHECK   AI reader: against math / calculation / language-pattern tests; the owner: against terrain
   -> OVERLAY        several fitting shapes on one problem; read where they disagree (the deviations)
   -> ADMIT          a mutated shape that holds is added with its scope and choices, not rejected for being unlisted
 ```
@@ -48,7 +48,7 @@ Checkers that passed every shared case: see COMPARISON.md. None is chosen for th
 
 ## Open
 ```text
-- which shapes are in the taught starting set (Kavik's to name; not inferred here)
+- which shapes are in the taught starting set (the owner's to name; not inferred here)
 - how "triangulates" is scored for an AI reader (a test design is owed, then a work order)
 - Thermoquantum electrodynamics equations into the Family/Principle equations (marker of 2026-12-08; which equations not yet confirmed)
 - F01-F16 equation files are stubs (prior audit); the redo replaces them, superseded text kept
